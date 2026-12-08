@@ -1,0 +1,46 @@
+{
+    "name": "exezine/exezine-php",
+    "description": "Official PHP library for the MAXFI payments API: hosted checkout, widget sessions, payments, refunds, payouts, balance and signed webhooks.",
+    "type": "library",
+    "keywords": ["maxfi", "payments", "payment gateway", "checkout", "api", "webhooks", "payouts"],
+    "homepage": "https://dev.exezine.az",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "MAXFI",
+            "homepage": "https://dev.exezine.az"
+        }
+    ],
+    "support": {
+        "email": "support@pay2net.co",
+        "docs": "https://dev.exezine.az"
+    },
+    "require": {
+        "php": ">=7.4 <8.5",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Maxfi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Maxfi\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --testsuite unit",
+        "test:e2e": "phpunit --testsuite e2e",
+        "analyse": "phpstan analyse --no-progress --memory-limit=512M"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
